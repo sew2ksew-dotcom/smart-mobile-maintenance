@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Smart Mobile Maintenance | Phone Repair in Bole, Addis Ababa</title>
+<meta name="description" content="Phone repair in Bole, Addis Ababa — screen, battery and charging repair with a free check and 2-week warranty. Next to Riverside Coffee House, Bole Road. Opening February 2027. Call or WhatsApp 0997 440 709." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --ink:#0b1e3a; --brand:#0a2540; --brand2:#123a63; --accent:#f97316; --accent-ink:#fff;
+    --bg:#f4f6f9; --card:#fff; --muted:#52657c; --line:#dde5ee; --soft:#eaf0f7;
+    --wa:#1faa55;
+  }
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans Ethiopic",-apple-system,"Segoe UI",Roboto,sans-serif;
+    padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));}
+  h1,h2,h3{font-family:Archivo,"Noto Sans Ethiopic",sans-serif;line-height:1.08;margin:0}
+  p{margin:0;line-height:1.55}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer;min-height:40px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+  /* Top bar + language controls */
+  .topbar{background:#111;color:#fff;font-size:13px}
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding-top:10px;padding-bottom:10px}
+  .controls{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .seg{display:flex;background:#2a2a2a;border:1px solid #444;border-radius:999px;padding:3px}
+  .seg button{border:0;background:transparent;color:#ddd;border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;min-height:36px}
+  .seg button[aria-pressed="true"]{background:#fff;color:#111}
+
+  /* Hero */
+  .hero{background:linear-gradient(150deg,var(--brand) 55%,var(--brand2));color:#fff;padding:44px 0 40px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border:34px solid rgba(255,255,255,.07);border-radius:50%}
+  .hero .wrap{position:relative;z-index:1}
+  .shop{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;opacity:.85}
+  .opening{display:inline-block;margin-top:16px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:14px;padding:7px 14px;border-radius:999px}
+  .hero h1{font-size:clamp(38px,8vw,64px);font-weight:900;margin:16px 0 14px;max-width:14ch}
+  .hero .sub{font-size:18px;opacity:.92;max-width:52ch}
+  .badges{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}
+  .badge{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:9px 14px;border-radius:999px;font-weight:700;font-size:14.5px}
+  .badge svg{flex:none}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:16.5px;padding:15px 24px;border-radius:14px;min-height:54px}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-call{background:#fff;color:var(--brand)}
+  .coffee{margin-top:26px;background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.45);border-radius:16px;padding:16px 18px;max-width:560px}
+  .coffee strong{font-family:Archivo,"Noto Sans Ethiopic",sans-serif;font-size:18px;display:block;margin-bottom:4px}
+  .coffee p{opacity:.92;font-size:15px}
+
+  section{padding:44px 0 6px}
+  .sec-head{margin-bottom:20px}
+  .sec-head h2{font-size:clamp(27px,5vw,38px);font-weight:800}
+  .sec-head p{color:var(--muted);margin-top:8px;max-width:62ch;font-size:16.5px}
+
+  /* Roll-down sections: Repairs, How it works, Questions */
+  section.roll{padding-top:26px}
+  .roll-head{width:100%;display:flex;align-items:center;gap:14px;text-align:left;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:18px 20px;min-height:68px;color:var(--ink);
+    transition:border-color .25s ease,background .25s ease}
+  .roll-head:hover{border-color:var(--brand2)}
+  .roll-head:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .roll-head .roll-title{font-family:Archivo,"Noto Sans Ethiopic",sans-serif;
+    font-size:clamp(24px,4.5vw,34px);font-weight:800;line-height:1.1}
+  .roll-head .roll-hint{display:block;margin-top:4px;color:var(--muted);
+    font-size:14px;font-weight:600}
+  .roll-head .chev{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;
+    background:var(--accent);color:#fff;display:grid;place-items:center;
+    transition:transform .35s ease}
+  .roll.open .roll-head{background:var(--soft);border-color:var(--brand2)}
+  .roll.open .chev{transform:rotate(180deg)}
+  .roll-panel{display:grid;grid-template-rows:0fr;visibility:hidden;
+    transition:grid-template-rows .45s ease,visibility 0s linear .45s}
+  .roll.open .roll-panel{grid-template-rows:1fr;visibility:visible;
+    transition:grid-template-rows .45s ease}
+  .roll-inner{min-height:0;overflow:hidden}
+  .roll-inner .roll-pad{padding-top:18px}
+  @media (prefers-reduced-motion:reduce){
+    .roll-panel,.roll.open .roll-panel,.roll-head .chev{transition:none}
+  }
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px}
+  .svc .ic{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:12px}
+  .svc h3{font-size:16.5px;font-weight:700}
+  .svc p{color:var(--muted);font-size:13.5px;margin-top:5px}
+
+  .brands{display:flex;flex-wrap:wrap;gap:9px}
+  .brand-chip{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15.5px}
+  .note{color:var(--muted);font-size:15px;margin-top:14px}
+
+  .estimate{background:var(--brand);color:#fff;border-radius:20px;padding:28px 24px;display:grid;gap:16px}
+  .estimate h2{font-size:clamp(24px,4.5vw,32px);font-weight:800}
+  .estimate p{opacity:.93;max-width:60ch}
+  .estimate .btn{justify-self:start}
+  @media(min-width:760px){.estimate{grid-template-columns:1fr auto;align-items:center;padding:34px}}
+
+  .steps{display:grid;gap:12px}
+  @media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px}
+  .step .num{width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:Archivo,sans-serif;font-weight:900;display:grid;place-items:center;font-size:17px;margin-bottom:12px}
+  .step h3{font-size:17px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14.5px}
+
+  .promises{display:grid;gap:12px}
+  @media(min-width:760px){.promises{grid-template-columns:repeat(3,1fr)}}
+  .promise{background:var(--soft);border-radius:16px;padding:20px 18px}
+  .promise h3{font-size:17px;margin-bottom:6px}
+  .promise p{color:var(--muted);font-size:14.5px}
+
+  .acc{display:flex;flex-wrap:wrap;gap:9px}
+  .acc span{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 16px;font-weight:600;font-size:15px}
+  .soon{background:var(--card);border:1.5px dashed var(--brand2);border-radius:16px;padding:20px}
+  .soon h3{font-size:18px;margin-bottom:6px}
+  .soon p{color:var(--muted);font-size:15px;max-width:62ch}
+
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+  summary{padding:17px 18px;font-weight:700;font-size:16px;cursor:pointer;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;color:var(--accent);font-weight:800;flex:none}
+  details[open] summary::after{content:"–"}
+  details .a{padding:0 18px 18px;color:var(--muted);font-size:15px;line-height:1.6}
+
+  .visit{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:20px}
+  @media(min-width:760px){.visit{grid-template-columns:1fr 1fr;padding:30px}}
+  .visit h3{font-size:18px;margin-bottom:10px}
+  .visit p{color:var(--muted);font-size:15.5px}
+  .hours{width:100%;border-collapse:collapse;font-size:15.5px}
+  .hours td{padding:8px 0;border-bottom:1px solid var(--line)}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .btn-dir{background:var(--accent);color:var(--accent-ink);margin-top:16px}
+
+  footer{margin-top:48px;background:var(--brand);color:#fff;padding:34px 0 30px}
+  footer .name{font-family:Archivo,sans-serif;font-weight:900;font-size:22px}
+  footer p{opacity:.9;font-size:15px;margin-top:6px}
+  footer .trust{margin-top:16px;font-weight:700;font-size:14.5px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  footer a{text-decoration:underline;text-underline-offset:3px}
+
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+    border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .sticky .row{max-width:640px;margin:0 auto;display:grid;grid-template-columns:1fr 1.35fr;gap:10px}
+  .sticky a{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;font-size:16.5px;border-radius:14px;padding:15px 10px;min-height:54px}
+  .sticky .call{background:var(--brand);color:#fff}
+  .sticky .wa{background:var(--wa);color:#fff}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">English</button>
+        <button type="button" id="lang-am" aria-pressed="false">አማርኛ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="shop">Smart Mobile Maintenance · Bole</div>
+    <span class="opening" data-en="Opening soon — February 2027" data-am="በቅርቡ ይከፈታል — February 2027">Opening soon — February 2027</span>
+    <h1 data-en="Drop it broken. Pick it up fixed." data-am="ተበላሽቶ ትተውት፣ ተስተካክሎ ይውሰዱት።">Drop it broken. Pick it up fixed.</h1>
+    <p class="sub" data-en="Phone repair in Bole, right next to Riverside Coffee House — have a coffee next door while you wait; many repairs are ready before your coffee gets cold. Free check first, exact price before we repair." data-am="በቦሌ፣ ከሪቨርሳይድ ቡና ቤት አጠገብ የስልክ ጥገና — በሚጠብቁበት ጊዜ አጠገብ ቡና ይጠጡ፤ ብዙ ጥገናዎች ቡናዎ ከመቀዝቀዙ በፊት ይጠናቀቃሉ። መጀመሪያ ነፃ ምርመራ፣ ከጥገናው በፊት ትክክለኛው ዋጋ።">Phone repair in Bole, right next to Riverside Coffee House — have a coffee next door while you wait; many repairs are ready before your coffee gets cold. Free check first, exact price before we repair.</p>
+    <div class="badges">
+      <span class="badge"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="Free check" data-am="ነፃ ምርመራ">Free check</span></span>
+      <span class="badge"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="Price before repair" data-am="ዋጋው ከጥገናው በፊት">Price before repair</span></span>
+      <span class="badge"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="Same-day if part in stock" data-am="ክፍሉ ካለ በተመሳሳይ ቀን">Same-day if part in stock</span></span>
+      <span class="badge"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="2-week warranty" data-am="የ2 ሳምንት ዋስትና">2-week warranty</span></span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/251997440709?text=Hello%20Smart%20Mobile%20Maintenance%2C%20I%20need%20a%20repair%20estimate.%0APhone%20model%3A%20%0AProblem%3A%20" target="_blank" rel="noopener">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+        <span data-en="WhatsApp estimate" data-am="በዋትስአፕ ዋጋ ጠይቅ">WhatsApp estimate</span></a>
+      <a class="btn btn-call" href="tel:+251997440709">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg>
+        0997 440 709</a>
+    </div>
+    <div class="coffee">
+      <strong data-en="Drop your phone, have coffee next door." data-am="ስልክዎን ትተው፣ አጠገብ ቡና ይጠጡ።">Drop your phone, have coffee next door.</strong>
+      <p data-en="We are right next to Riverside Coffee House. Leave your phone with us, enjoy a coffee, and pick it up tested and ready." data-am="ከሪቨርሳይድ ቡና ቤት አጠገብ ነን። ስልክዎን ከእኛ ትተው ቡና ይጠጡ፣ ከዚያ ተፈትኖ ዝግጁ ሆኖ ይውሰዱት።">We are right next to Riverside Coffee House. Leave your phone with us, enjoy a coffee, and pick it up tested and ready.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="services" class="roll">
+    <button type="button" class="roll-head" aria-expanded="false" aria-controls="services-panel">
+      <span>
+        <span class="roll-title" data-en="What we repair" data-am="የምናስተካክላቸው">What we repair</span>
+        <span class="roll-hint" data-en="Tap to open" data-am="ለመክፈት ይንኩ">Tap to open</span>
+      </span>
+      <span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></span>
+    </button>
+    <div class="roll-panel" id="services-panel" aria-hidden="true" inert>
+      <div class="roll-inner"><div class="roll-pad">
+        <p class="note" style="margin:0 0 16px" data-en="Every repair starts with a free check. We tell you the exact price before we start — you decide." data-am="እያንዳንዱ ጥገና በነፃ ምርመራ ይጀምራል። ከመጀመራችን በፊት ትክክለኛውን ዋጋ እንነግርዎታለን — ውሳኔው የእርስዎ ነው።">Every repair starts with a free check. We tell you the exact price before we start — you decide.</p>
+        <div class="grid" id="svc-grid"></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="brands">
+    <div class="sec-head">
+      <h2 data-en="Brands we service" data-am="የምናገለግላቸው ብራንዶች">Brands we service</h2>
+    </div>
+    <div class="brands">
+      <span class="brand-chip">iPhone</span><span class="brand-chip">Samsung</span><span class="brand-chip">Tecno</span>
+      <span class="brand-chip">Infinix</span><span class="brand-chip">itel</span><span class="brand-chip">Xiaomi</span>
+      <span class="brand-chip">Oppo</span><span class="brand-chip">Vivo</span><span class="brand-chip">Huawei</span>
+      <span class="brand-chip">Google Pixel</span>
+    </div>
+    <p class="note" data-en="Parts and repair time depend on your exact model. Send us your model on WhatsApp and we will check the part for you." data-am="ክፍሎች እና የጥገና ጊዜ በትክክለኛው ሞዴልዎ ይወሰናሉ። ሞዴልዎን በዋትስአፕ ይላኩልን፣ ክፍሉን እንፈትሽልዎታለን።">Parts and repair time depend on your exact model. Send us your model on WhatsApp and we will check the part for you.</p>
+  </section>
+
+  <section>
+    <div class="estimate">
+      <div>
+        <h2 data-en="Get an estimate on WhatsApp" data-am="በዋትስአፕ የዋጋ ግምት ያግኙ">Get an estimate on WhatsApp</h2>
+        <p style="margin-top:10px" data-en="We don't post repair prices online because the price depends on your model and the part quality you choose. Message us your phone model and the problem for an estimate — the final price is confirmed after the free in-shop check, before any repair." data-am="የጥገና ዋጋዎችን በመስመር ላይ አንለጥፍም፣ ምክንያቱም ዋጋው በሞዴልዎ እና በሚመርጡት የክፍል ጥራት ይወሰናል። የስልክዎን ሞዴል እና ችግሩን ለግምት ይላኩልን — የመጨረሻው ዋጋ ከነፃው የሱቅ ምርመራ በኋላ፣ ከማንኛውም ጥገና በፊት ይረጋገጣል።">We don't post repair prices online because the price depends on your model and the part quality you choose. Message us your phone model and the problem for an estimate — the final price is confirmed after the free in-shop check, before any repair.</p>
+      </div>
+      <a class="btn btn-wa" href="https://wa.me/251997440709?text=Hello%20Smart%20Mobile%20Maintenance%2C%20I%20need%20a%20repair%20estimate.%0APhone%20model%3A%20%0AProblem%3A%20" target="_blank" rel="noopener">
+        <span data-en="Send model + problem" data-am="ሞዴል + ችግር ላክ">Send model + problem</span></a>
+    </div>
+  </section>
+
+  <section id="how" class="roll">
+    <button type="button" class="roll-head" aria-expanded="false" aria-controls="how-panel">
+      <span>
+        <span class="roll-title" data-en="How it works" data-am="እንዴት እንደሚሠራ">How it works</span>
+        <span class="roll-hint" data-en="Tap to open" data-am="ለመክፈት ይንኩ">Tap to open</span>
+      </span>
+      <span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></span>
+    </button>
+    <div class="roll-panel" id="how-panel" aria-hidden="true" inert>
+      <div class="roll-inner"><div class="roll-pad">
+    <div class="steps">
+      <div class="step"><div class="num">1</div>
+        <h3 data-en="Walk in or message us" data-am="ይግቡ ወይም መልእክት ይላኩ">Walk in or message us</h3>
+        <p data-en="Come to the shop next to Riverside Coffee House, or WhatsApp us your model and problem first." data-am="ከሪቨርሳይድ ቡና ቤት አጠገብ ወደሚገኘው ሱቅ ይምጡ፣ ወይም መጀመሪያ ሞዴልዎንና ችግርዎን በዋትስአፕ ይላኩ።">Come to the shop next to Riverside Coffee House, or WhatsApp us your model and problem first.</p></div>
+      <div class="step"><div class="num">2</div>
+        <h3 data-en="Free check, exact price" data-am="ነፃ ምርመራ፣ ትክክለኛ ዋጋ">Free check, exact price</h3>
+        <p data-en="We examine your phone for free and tell you the exact price before any repair." data-am="ስልክዎን በነፃ እንመረምራለን፣ ከማንኛውም ጥገና በፊት ትክክለኛውን ዋጋ እንነግርዎታለን።">We examine your phone for free and tell you the exact price before any repair.</p></div>
+      <div class="step"><div class="num">3</div>
+        <h3 data-en="You approve, we repair" data-am="እርስዎ ያጽድቃሉ፣ እኛ እናስተካክላለን">You approve, we repair</h3>
+        <p data-en="Same-day repair when the part is in stock. If we are busy, we tell you the pickup time before we start." data-am="ክፍሉ ካለ በተመሳሳይ ቀን እንጠግናለን። ሥራ ከበዛብን፣ ከመጀመራችን በፊት የሚወስዱበትን ሰዓት እንነግርዎታለን።">Same-day repair when the part is in stock. If we are busy, we tell you the pickup time before we start.</p></div>
+      <div class="step"><div class="num">4</div>
+        <h3 data-en="Test together, 2-week warranty" data-am="አብረን እንፈትናለን፣ የ2 ሳምንት ዋስትና">Test together, 2-week warranty</h3>
+        <p data-en="At pickup we test the phone together before you pay. Repairs carry a 2-week warranty." data-am="ሲወስዱ ከመክፈልዎ በፊት ስልኩን አብረን እንፈትናለን። ጥገናዎች የ2 ሳምንት ዋስትና አላቸው።">At pickup we test the phone together before you pay. Repairs carry a 2-week warranty.</p></div>
+    </div>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 data-en="Our promise" data-am="ቃላችን">Our promise</h2></div>
+    <div class="promises">
+      <div class="promise">
+        <h3 data-en="Test together before you pay" data-am="ከመክፈልዎ በፊት አብረን እንፈትናለን">Test together before you pay</h3>
+        <p data-en="Screen, touch, calls, camera — we check it with you at pickup, so you leave sure it works." data-am="ስክሪን፣ ንክኪ፣ ጥሪ፣ ካሜራ — ሲወስዱ ከእርስዎ ጋር እንፈትናለን፣ ስለዚህ እንደሚሠራ እርግጠኛ ሆነው ይሄዳሉ።">Screen, touch, calls, camera — we check it with you at pickup, so you leave sure it works.</p></div>
+      <div class="promise">
+        <h3 data-en="Honest parts: original vs copy" data-am="ታማኝ ክፍሎች፦ ኦሪጅናል ከኮፒ">Honest parts: original vs copy</h3>
+        <p data-en="If we offer original and copy/compatible parts, we label them clearly and explain the price difference. We never call a copy part original." data-am="ኦሪጅናል እና ኮፒ ክፍሎችን ካቀረብን፣ በግልጽ እንለያቸዋለን የዋጋ ልዩነቱንም እናስረዳለን። የኮፒ ክፍልን ኦሪጅናል ብለን አንጠራም።">If we offer original and copy/compatible parts, we label them clearly and explain the price difference. We never call a copy part original.</p></div>
+      <div class="promise">
+        <h3 data-en="Your data stays yours" data-am="መረጃዎ የእርስዎ ሆኖ ይቆያል">Your data stays yours</h3>
+        <p data-en="Screen and battery repairs do not erase your data. We only ask for your PIN if it is truly needed for testing — and we explain why first." data-am="የስክሪን እና የባትሪ ጥገና መረጃዎን አያጠፋም። የይለፍ ቃልዎን የምንጠይቀው ለሙከራ በእውነት ካስፈለገ ብቻ ነው — ምክንያቱንም መጀመሪያ እናስረዳለን።">Screen and battery repairs do not erase your data. We only ask for your PIN if it is truly needed for testing — and we explain why first.</p></div>
+    </div>
+  </section>
+
+  <section id="accessories">
+    <div class="sec-head">
+      <h2 data-en="Accessories" data-am="ተጨማሪ ዕቃዎች">Accessories</h2>
+      <p data-en="Arriving with our opening. Prices will be posted here when the stock arrives." data-am="ከመከፈታችን ጋር ይመጣሉ። ዕቃዎቹ ሲደርሱ ዋጋዎቹ እዚህ ይለጠፋሉ።">Arriving with our opening. Prices will be posted here when the stock arrives.</p>
+    </div>
+    <div class="acc">
+      <span data-en="Phone covers" data-am="የስልክ ሽፋኖች">Phone covers</span>
+      <span data-en="Screen protectors + installation" data-am="የስክሪን መከላከያ + መግጠም">Screen protectors + installation</span>
+      <span data-en="Chargers" data-am="ቻርጀሮች">Chargers</span>
+      <span data-en="Cables" data-am="ኬብሎች">Cables</span>
+      <span data-en="Earbuds" data-am="የጆሮ ማዳመጫዎች">Earbuds</span>
+      <span data-en="Memory cards" data-am="የማህደረ ትውስታ ካርዶች">Memory cards</span>
+      <span data-en="Power banks" data-am="ፓወር ባንኮች">Power banks</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="soon">
+      <h3 data-en="Laptop maintenance — coming soon" data-am="የላፕቶፕ ጥገና — በቅርቡ">Laptop maintenance — coming soon</h3>
+      <p data-en="Phone repair is our focus at opening. We are preparing laptop maintenance and will announce it here when we are ready to offer it properly." data-am="በመከፈታችን ጊዜ ትኩረታችን የስልክ ጥገና ነው። የላፕቶፕ ጥገናን እያዘጋጀን ነው፣ በትክክል ለመስጠት ዝግጁ ስንሆን እዚህ እናሳውቃለን።">Phone repair is our focus at opening. We are preparing laptop maintenance and will announce it here when we are ready to offer it properly.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="roll">
+    <button type="button" class="roll-head" aria-expanded="false" aria-controls="faq-panel">
+      <span>
+        <span class="roll-title" data-en="Questions" data-am="ጥያቄዎች">Questions</span>
+        <span class="roll-hint" data-en="Tap to open" data-am="ለመክፈት ይንኩ">Tap to open</span>
+      </span>
+      <span class="chev" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></span>
+    </button>
+    <div class="roll-panel" id="faq-panel" aria-hidden="true" inert>
+      <div class="roll-inner"><div class="roll-pad">
+        <div id="faq-list"></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="sec-head"><h2 data-en="Visit us" data-am="ይጎብኙን">Visit us</h2></div>
+    <div class="visit">
+      <div>
+        <h3 data-en="Location" data-am="አድራሻ">Location</h3>
+        <p data-en="Smart Mobile Maintenance, right next to Riverside Coffee House, Bole Road, Wereda 17, Addis Ababa." data-am="ስማርት ሞባይል ሜንቴናንስ፣ ከሪቨርሳይድ ቡና ቤት አጠገብ፣ ቦሌ መንገድ፣ ወረዳ 17፣ አዲስ አበባ።">Smart Mobile Maintenance, right next to Riverside Coffee House, Bole Road, Wereda 17, Addis Ababa.</p>
+        <p style="margin-top:10px"><span data-en="Opening soon — February 2027." data-am="በቅርቡ ይከፈታል — February 2027።">Opening soon — February 2027.</span><br>
+        <span data-en="Call or WhatsApp:" data-am="ይደውሉ ወይም ዋትስአፕ፦">Call or WhatsApp:</span> <a href="tel:+251997440709" style="font-weight:800">0997 440 709</a></p>
+        <a class="btn btn-dir" href="https://www.google.com/maps/search/?api=1&query=Riverside+Coffee+House+Bole+Road+Addis+Ababa" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-en="Get directions" data-am="አቅጣጫ አግኝ">Get directions</span></a>
+      </div>
+      <div>
+        <h3 data-en="Opening hours" data-am="የሥራ ሰዓታት">Opening hours</h3>
+        <table class="hours">
+          <tr><td data-en="Monday – Saturday" data-am="ሰኞ – ቅዳሜ">Monday – Saturday</td><td>9:00 AM – 7:00 PM</td></tr>
+          <tr><td data-en="Sunday" data-am="እሁድ">Sunday</td><td>10:00 AM – 2:00 PM</td></tr>
+        </table>
+        <p class="note" data-en="Walk-ins welcome. WhatsApp your model first and we can check if your part is in stock." data-am="ያለ ቀጠሮ መምጣት ይችላሉ። ሞዴልዎን አስቀድመው በዋትስአፕ ይላኩ፣ ክፍልዎ እንዳለ እንፈትሻለን።">Walk-ins welcome. WhatsApp your model first and we can check if your part is in stock.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="name">Smart Mobile Maintenance</div>
+    <p data-en="Phone repair in Bole — next to Riverside Coffee House, Bole Road, Wereda 17, Addis Ababa." data-am="በቦሌ የስልክ ጥገና — ከሪቨርሳይድ ቡና ቤት አጠገብ፣ ቦሌ መንገድ፣ ወረዳ 17፣ አዲስ አበባ።">Phone repair in Bole — next to Riverside Coffee House, Bole Road, Wereda 17, Addis Ababa.</p>
+    <p><a href="tel:+251997440709">0997 440 709</a> · <span data-en="Mon–Sat 9 AM–7 PM · Sun 10 AM–2 PM" data-am="ሰኞ–ቅዳሜ 9 AM–7 PM · እሁድ 10 AM–2 PM">Mon–Sat 9 AM–7 PM · Sun 10 AM–2 PM</span></p>
+    <div class="trust">
+      <span data-en="✓ Free check" data-am="✓ ነፃ ምርመራ">✓ Free check</span>
+      <span data-en="✓ Price before repair" data-am="✓ ዋጋው ከጥገናው በፊት">✓ Price before repair</span>
+      <span data-en="✓ 2-week warranty" data-am="✓ የ2 ሳምንት ዋስትና">✓ 2-week warranty</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="row">
+    <a class="call" href="tel:+251997440709">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg>
+      <span data-en="Call now" data-am="አሁን ደውል">Call now</span></a>
+    <a class="wa" href="https://wa.me/251997440709?text=Hello%20Smart%20Mobile%20Maintenance%2C%20I%20need%20a%20repair%20estimate.%0APhone%20model%3A%20%0AProblem%3A%20" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      <span data-en="WhatsApp estimate" data-am="በዋትስአፕ ዋጋ ጠይቅ">WhatsApp estimate</span></a>
+  </div>
+</div>
+
+<script>
+var ICONS = {
+  screen:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18.5h2"/>',
+  battery:'<rect x="2" y="8" width="17" height="9" rx="2"/><path d="M22 11v3"/><path d="M11 9.5L8.5 12.5h3L9 15.5"/>',
+  port:'<path d="M9 2v6M15 2v6"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v5"/>',
+  camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+  speaker:'<path d="M4 10v4h3l5 4V6l-5 4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/>',
+  glass:'<rect x="7" y="2" width="10" height="20" rx="2"/><circle cx="10.5" cy="6" r="1.3"/><circle cx="14" cy="6" r="1.3"/>',
+  transfer:'<path d="M4 8h13M14 4l4 4-4 4"/><path d="M20 16H7M10 12l-4 4 4 4"/>',
+  recovery:'<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>',
+  unlock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.8-1.3"/>',
+  board:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>'
+};
+var SERVICES = [
+  {icon:'screen', en:'Screen replacement', am:'የስክሪን መቀየር', den:'Cracked or black screen replaced and tested with you.', dam:'የተሰነጠቀ ወይም የጠፋ ስክሪን ይቀየራል፣ ከእርስዎ ጋርም ይፈተናል።'},
+  {icon:'battery', en:'Battery replacement', am:'የባትሪ መቀየር', den:'Battery draining fast or swelling? We replace it safely.', dam:'ባትሪው በፍጥነት ይወርዳል ወይም አብጧል? በጥንቃቄ እንቀይራለን።'},
+  {icon:'port', en:'Charging port repair', am:'የቻርጅ መግቢያ ጥገና', den:'Phone not charging or cable loose — we check and repair the port.', dam:'ስልኩ አይሞላም ወይም ኬብሉ ይላላቃል — መግቢያውን እንፈትሻለን፣ እናስተካክላለን።'},
+  {icon:'camera', en:'Camera replacement', am:'የካሜራ መቀየር', den:'Blurry photos or a camera that will not open.', dam:'የደበዘዙ ፎቶዎች ወይም የማይከፈት ካሜራ።'},
+  {icon:'speaker', en:'Speaker & microphone', am:'ድምጽ ማጉያ እና ማይክሮፎን', den:'Cannot hear calls, or people cannot hear you.', dam:'ጥሪ አይሰማም፣ ወይም ሰዎች ድምጽዎን አይሰሙም።'},
+  {icon:'glass', en:'Back glass replacement', am:'የኋላ መስታወት መቀየር', den:'Cracked back glass replaced for a clean, safe finish.', dam:'የተሰነጠቀ የኋላ መስታወት ለንጹህና ደህንነቱ የተጠበቀ አጨራረስ ይቀየራል።'},
+  {icon:'transfer', en:'Data transfer', am:'መረጃ ማዛወር', den:'Move your photos, contacts and files to your new phone.', dam:'ፎቶዎችዎን፣ አድራሻዎችዎንና ፋይሎችዎን ወደ አዲሱ ስልክዎ ያዛውሩ።'},
+  {icon:'recovery', en:'Data recovery', am:'መረጃ ማግኘት', den:'Phone will not turn on? We try to recover your data — no guarantee, and we tell you honestly.', dam:'ስልኩ አይከፈትም? መረጃዎን ለማግኘት እንሞክራለን — ዋስትና የለም፣ በታማኝነትም እንነግርዎታለን።'},
+  {icon:'unlock', en:'Unlock help for owners', am:'ለባለቤቶች የመክፈት እገዛ', den:'Account/unlock help for your own phone only, with proof of ownership.', dam:'ለራስዎ ስልክ ብቻ፣ የባለቤትነት ማረጋገጫ ጋር፣ የአካውንት/መክፈት እገዛ።'},
+  {icon:'board', en:'Board check — ask us', am:'የቦርድ ምርመራ — ይጠይቁን', den:'Motherboard problem? Ask us — we check it and tell you honestly if we can fix it.', dam:'የቦርድ ችግር አለ? ይጠይቁን — እንፈትሻለን፣ ማስተካከል እንደምንችል በታማኝነት እንነግርዎታለን።'}
+];
+var FAQS = [
+  {qen:'How much does a repair cost?', qam:'ጥገና ስንት ያስከፍላል?',
+   aen:'It depends on your phone model and the part quality you choose (original or copy). WhatsApp us your model and the problem for an estimate. The final price is confirmed after the free in-shop check — before any repair starts.',
+   aam:'በስልክዎ ሞዴል እና በሚመርጡት የክፍል ጥራት (ኦሪጅናል ወይም ኮፒ) ይወሰናል። ሞዴልዎንና ችግሩን ለግምት በዋትስአፕ ይላኩ። የመጨረሻው ዋጋ ከነፃው የሱቅ ምርመራ በኋላ — ከማንኛውም ጥገና በፊት — ይረጋገጣል።'},
+  {qen:'Will I lose my photos and data?', qam:'ፎቶዎቼንና መረጃዬን አጣለሁ?',
+   aen:'Screen and battery repairs do not erase your data. Still, back up your phone if you can. We only ask for your PIN if it is truly needed for testing, and we explain why first.',
+   aam:'የስክሪን እና የባትሪ ጥገና መረጃዎን አያጠፋም። ሆኖም ከቻሉ ስልክዎን ምትኬ ያስቀምጡ። የይለፍ ቃልዎን የምንጠይቀው ለሙከራ በእውነት ካስፈለገ ብቻ ነው፣ ምክንያቱንም መጀመሪያ እናስረዳለን።'},
+  {qen:'Original parts or copy parts?', qam:'ኦሪጅናል ክፍሎች ወይስ ኮፒ?',
+   aen:'We label them honestly. If both options exist for your model, we explain the price and quality difference and you choose. We never sell a copy part as original.',
+   aam:'በትክክል እንለያቸዋለን። ለሞዴልዎ ሁለቱም አማራጮች ካሉ፣ የዋጋና የጥራት ልዩነቱን እናስረዳለን፣ እርስዎም ይመርጣሉ። የኮፒ ክፍልን ኦሪጅናል ብለን አንሸጥም።'},
+  {qen:'What does the 2-week warranty cover?', qam:'የ2 ሳምንት ዋስትና ምን ይሸፍናል?',
+   aen:'If the same problem comes back within 14 days (two weeks), bring your receipt and we fix it under warranty. New drop damage or water damage after the repair is not covered.',
+   aam:'ተመሳሳዩ ችግር በ14 ቀናት (ሁለት ሳምንት) ውስጥ ከተመለሰ፣ ደረሰኝዎን ይዘው ይምጡ፣ በዋስትና እናስተካክላለን። ከጥገናው በኋላ የሚከሰት አዲስ የወደቀ ጉዳት ወይም የውሃ ጉዳት አይሸፈንም።'},
+  {qen:'Do I need an appointment?', qam:'ቀጠሮ ያስፈልገኛል?',
+   aen:'No — walk-ins are welcome. But if you WhatsApp us your model first, we can check whether your part is in stock before you come.',
+   aam:'አያስፈልግም — ያለ ቀጠሮ መምጣት ይችላሉ። ግን ሞዴልዎን አስቀድመው በዋትስአፕ ከላኩ፣ ከመምጣትዎ በፊት ክፍልዎ እንዳለ መፈተሽ እንችላለን።'}
+];
+
+var lang = 'en';
+function renderServices(){
+  document.getElementById('svc-grid').innerHTML = SERVICES.map(function(s){
+    return '<div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+ICONS[s.icon]+'</svg></div><h3>'+(lang==='am'?s.am:s.en)+'</h3><p>'+(lang==='am'?s.dam:s.den)+'</p></div>';
+  }).join('');
+}
+function renderFaqs(){
+  document.getElementById('faq-list').innerHTML = FAQS.map(function(f){
+    return '<details><summary>'+(lang==='am'?f.qam:f.qen)+'</summary><p class="a">'+(lang==='am'?f.aam:f.aen)+'</p></details>';
+  }).join('');
+}
+function setLang(next){
+  lang = next;
+  document.documentElement.lang = next === 'am' ? 'am' : 'en';
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    el.textContent = next === 'am' ? el.getAttribute('data-am') : el.getAttribute('data-en');
+  });
+  document.getElementById('lang-en').setAttribute('aria-pressed', next==='en');
+  document.getElementById('lang-am').setAttribute('aria-pressed', next==='am');
+  updateRollHints();
+  renderServices(); renderFaqs();
+}
+function updateRollHints(){
+  document.querySelectorAll('.roll').forEach(function(sec){
+    var hint = sec.querySelector('.roll-hint');
+    var open = sec.classList.contains('open');
+    hint.setAttribute('data-en', open ? 'Tap to close' : 'Tap to open');
+    hint.setAttribute('data-am', open ? 'ለመዝጋት ይንኩ' : 'ለመክፈት ይንኩ');
+    hint.textContent = lang === 'am' ? hint.getAttribute('data-am') : hint.getAttribute('data-en');
+  });
+}
+document.querySelectorAll('.roll-head').forEach(function(head){
+  head.addEventListener('click', function(){
+    var sec = head.closest('.roll');
+    var panel = document.getElementById(head.getAttribute('aria-controls'));
+    var open = sec.classList.toggle('open');
+    head.setAttribute('aria-expanded', open);
+    panel.setAttribute('aria-hidden', !open);
+    if (open) { panel.removeAttribute('inert'); } else { panel.setAttribute('inert', ''); }
+    updateRollHints();
+  });
+});
+document.getElementById('lang-en').addEventListener('click', function(){ setLang('en'); });
+document.getElementById('lang-am').addEventListener('click', function(){ setLang('am'); });
+renderServices(); renderFaqs();
+</script>
+</body>
+</html>
